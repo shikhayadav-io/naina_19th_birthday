@@ -234,10 +234,10 @@ st.markdown("---")
 memories = [
     {"tag": "Memory 1", "title": "Our first achievement💫", "photo": "photo-1.", "note": "🎂 Wishing you the happiest 19th Birthday! May this year bring endless happiness and beautiful moments in your life."},
     {"tag": "Memory 2", "title": "The photo of togetherness 📚", "photo": "photo-2", "note": "🚀 May your technical skills, coding journey, and future career shine bright like a star! Success is waiting for you."},
-    {"tag": "Memory 3", "title": "imaginary Cooperate Employees", "photo": "photo-3", "note": "🤝 Thank you for being such an incredible friend! College lectures and study stress become so easy with you around."},
+    {"tag": "Memory 3", "title": "imaginary Corporate Employees", "photo": "photo-3", "note": "🤝 Thank you for being such an incredible friend! College lectures and study stress become so easy with you around."},
     {"tag": "Memory 4", "title": "Leadership which is our shine 🤝", "photo": "photo-4", "note": "🎂 Happy Birthday Naina! May your smile never fade and your dreams get bigger and bigger every single day."},
     {"tag": "Memory 5", "title": "Picnic enjoyment 💡", "photo": "photo-5", "note": "🚀 Wishing you top grades in B.Tech, zero bugs in your code, and limitless success in everything you build!"},
-    {"tag": "Memory 6", "title": "Beginning of carrier suprisingly in same college and branch☕", "photo": "photo-6", "note": "🤝 Thank you for all the endless gup-shup, chai breaks, and for always understanding without saying a word."},
+    {"tag": "Memory 6", "title": "Beginning of career surprisingly in same college and branch☕", "photo": "photo-6", "note": "🤝 Thank you for all the endless gup-shup, chai breaks, and for always understanding without saying a word."},
     {"tag": "Memory 7", "title": "First year photo capture in the symbol of using mobile phone in college 🤍", "photo": "photo-7", "note": "🎂 Happy 19th! May this new chapter of your life be filled with pure peace, good health, and infinite achievements."},
     {"tag": "Memory 8", "title": "After farewell meeting 1st time in school ", "photo": "photo-8", "note": "🚀 To a future leader and innovator! May your vision and hard work take you to the highest peaks of your career."},
     {"tag": "Memory 9", "title": "Growing Together 🌱", "photo": "photo-9", "note": "🤝 Thank you for being my constant support system through all project stress, exams, and daily chaos!"},
@@ -333,7 +333,7 @@ with st.expander("🌟 Open when you feel low or stressed..."):
         <div class="dil-ki-baat-card">
             <div class="dil-ki-baat-title">💙 Remember How Strong You Are!</div>
             <div class="dil-ki-baat-text">
-                Naina, you are super strong and capable! College deadlines, exams, ya life challenges... sab smooth ho jayenge, tension mat lo! Tumhare andar ki strength aur determination hamesha tumhe aage le jayegi. Mai Tumhare saath hoon, hamesha! 💪✨ Tum sirf Meri vo friend nhi ho jisse mai bat sirf hasne ke liye karti hu, balki tum meri sabhi feelings and emotions ki equal distributer ho.. Mere liye ye sabhi  technical knowledge jo ham gain kar rhe hai, shayad itni jyada tough hoti ki tum soch nhi sakti.. Again I want to say you LOVE YOU TOO MUCH..
+                Naina, you are super strong and capable! College deadlines, exams, ya life challenges... sab smooth ho jayenge, tension mat lo! Tumhare andar ki strength aur determination hamesha tumhe aage le jayegi. Mai Tumhare saath hoon, hamesha! 💪✨ Tum sirf Meri vo friend nhi ho jisse mai bat sirf hasne ke liye karti hu, balki tum meri sabhi feelings and emotions ki equal distributer ho.. Mere liye ye sabhi technical knowledge jo ham gain kar rhe hai, shayad itni jyada tough hoti ki tum soch nhi sakti.. Again I want to say you LOVE YOU TOO MUCH..
             </div>
         </div>
     """, unsafe_allow_html=True)
