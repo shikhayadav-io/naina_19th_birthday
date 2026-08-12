@@ -221,7 +221,7 @@ with popup_placeholder.container():
     """, unsafe_allow_html=True)
 
 # 10 Seconds Wait for Initial Pop-up
-time.sleep(10)
+time.sleep(1)
 
 # Audio Track
 audio_path = get_file_path("song")
